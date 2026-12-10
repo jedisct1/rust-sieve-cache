@@ -11,6 +11,7 @@ authors = ["Frank Denis <github@pureftpd.org>"]
 categories = ["algorithms", "caching", "concurrency", "data-structures"]
 readme = "README.md"
 rust-version = "1.60.0"
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [features]
 default = ["sync", "sharded", "weighted"]
