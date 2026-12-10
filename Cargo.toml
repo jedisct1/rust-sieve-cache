@@ -1,6 +1,6 @@
 [package]
 name = "sieve-cache"
-version = "1.2.0"
+version = "1.2.1"
 edition = "2021"
 description = "In-memory cache using SIEVE eviction, with concurrent, thread-safe, sharded, and weighted cache variants"
 repository = "https://github.com/jedisct1/rust-sieve-cache"
